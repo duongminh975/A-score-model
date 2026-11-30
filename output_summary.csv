@@ -1,0 +1,2 @@
+n_applications,default_rate,features_screened,features_retained,auc_train,auc_test,gini_test,ks_test,score_min,score_max,brier_score,log_loss,psi_score,psi_predicted_pd
+1000,0.3,20,16,0.8238,0.8,0.6,0.519,424,626,0.1583,0.4841,0.0188,0.0251

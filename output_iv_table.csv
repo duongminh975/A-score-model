@@ -1,0 +1,21 @@
+feature,iv,n_bins,predictive_power
+status,0.6299955850116544,4,Mạnh bất thường
+credit_history,0.25200198337539675,5,Trung bình
+savings,0.22131056750588313,5,Trung bình
+duration,0.18378489787887523,5,Trung bình
+property,0.1386107580417404,4,Trung bình
+employment_duration,0.1385327302935344,5,Trung bình
+purpose,0.12899234151902653,10,Trung bình
+other_installment_plans,0.11757906559613955,3,Trung bình
+housing,0.10270559863401597,3,Trung bình
+foreign_worker,0.06570500860633996,2,Yếu
+amount,0.06362614695195902,5,Yếu
+age,0.046711800915082556,5,Yếu
+personal_status_sex,0.039472325703312265,4,Yếu
+installment_rate,0.032591259641884945,4,Yếu
+other_debtors,0.02588596035263359,3,Yếu
+job,0.02382706328039937,4,Yếu
+number_credits,0.004323481062932713,4,Không có khả năng dự báo
+telephone,0.002855489187388961,2,Không có khả năng dự báo
+present_residence,0.0020193395874572593,4,Không có khả năng dự báo
+people_liable,0.0002380728093942624,2,Không có khả năng dự báo
