@@ -130,7 +130,7 @@ Notebook giữ các biến có IV ≥ 0,02, tức giữ 16 trong 20 biến. Bố
 
 Biến WoE của 16 biến được dùng làm đầu vào cho `LogisticRegression(C=1.0, max_iter=1000, random_state=42)` (các tham số còn lại là mặc định của scikit-learn, trong đó có regularization L2). Nhóm chưa từng xuất hiện ở tập kiểm tra được gán WoE = 0 (trung tính). Đầu ra là PD huấn luyện và PD kiểm tra.
 
-Hệ số của 15/16 biến mang dấu âm, đúng như kỳ vọng vì WoE cao nghĩa là rủi ro thấp. Riêng `job` có hệ số dương (+0,4536), ngược chiều với các biến còn lại. Xem thêm ở [mục 11](#11-hạn-chế-và-hướng-phát-triển).
+Hệ số của 15/16 biến mang dấu âm, đúng như kỳ vọng vì WoE cao nghĩa là rủi ro thấp. Riêng `job` có hệ số dương (+0,4536), ngược chiều với các biến còn lại.
 
 ### 5.6 Credit Scorecard
 
