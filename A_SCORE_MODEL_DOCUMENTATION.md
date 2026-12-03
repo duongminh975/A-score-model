@@ -1,4 +1,3 @@
-# TÀI LIỆU CHUYÊN MÔN
 # XÂY DỰNG MÔ HÌNH CHẤM ĐIỂM TÍN DỤNG HỒ SƠ VAY (APPLICATION SCORECARD)
 
 **Dự án:** PD Estimation & Credit Scorecard Development  
